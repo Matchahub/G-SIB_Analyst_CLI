@@ -1,0 +1,7 @@
+pypdf
+pandas
+scikit-learn
+transformers==4.32.1
+torch
+requests
+ollama
